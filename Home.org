@@ -87,3 +87,12 @@ var  validator = new JssValidator();
     var result = validator.ValidateAll();
 
 #+END_QUOTE
+
+-----------------------------------------------
+
+* JSON de retorno:
+
+Caso você faça uma validação específica você terá o seguinte JSON de retorno: [[https://imgur.com/jEFSYBb]]
+
+
+Caso você faça uma validação de um conjunto de valores você terá o seguinte JSON de retorno: [[https://imgur.com/mrjmFyn]]
