@@ -62,9 +62,19 @@ var  validator = new JssValidator();
 
 #+END_QUOTE
 
+
+#+BEGIN_QUOTE
+
      validator.AddValidation("#cpfId", validator.ValidateCPF, "CPF invalido!");
+
+#+END_QUOTE
+
+
+#+BEGIN_QUOTE
+
      validator.AddValidation("#cnpjId", validator.ValidateCNPJ, "CNPJ invalido!");
 
+#+END_QUOTE
 
 /Após adicionar as validações, você apenas precisa chamar o método ValidateAll, e o validador irá validar todo o conjunto retornando se todos os dados estão validos e quais não estão:/
 
