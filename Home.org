@@ -1,0 +1,75 @@
+* JssValidator
+
+Plugin de validação de dados com funções pré definidas retornando um JSON com o resultado da validação e a mensagem de erro, dentre as validações disponíveis estão:
+
+***  Validação de Email
+***  Validação de CNPJ
+***  Validação de CPF
+
+-------------------------------------------------
+
+* Instalação:
+
+É necessário realizar o download do arquivo "jssvalidator.js" e importá-lo ao seu projeto.
+
+#+BEGIN_QUOTE
+<script src="validator.js"></script>
+#+END_QUOTE
+
+
+--------------------------------------------------
+
+* Utilização:
+
+Você pode utilizá-lo para uma validação específica, como:
+
+/Instância do validador
+
+#+BEGIN_QUOTE
+
+var  validator = new JssValidator();
+
+#+END_QUOTE
+
+/O primeiro parâmetro da função é o identificador/classe do elemento a ser verificado.
+O segundo parâmetro da função é a mensagem de erro a ser retornada no JSON. /
+
+#+BEGIN_QUOTE
+
+validator.ValidateMail('#cnpjId', 'CNPJ inválido, insira um CNPJ correto!');
+
+#+END_QUOTE
+
+
+--------------------------------------------------
+
+
+Você pode utilizá-lo par validar um conjunto de elementos:
+
+/Instância do validador:/
+
+#+BEGIN_QUOTE
+
+var  validator = new JssValidator();
+
+#+END_QUOTE
+
+/A função AddValidation permite que você adicione elementos que irão ser validados em um conjunto (Por exemplo, na validação de um formulário):/
+
+#+BEGIN_QUOTE
+
+     validator.AddValidation("#mailid", validator.ValidateMail, "Email invalido!");
+
+#+END_QUOTE
+
+     validator.AddValidation("#cpfId", validator.ValidateCPF, "CPF invalido!");
+     validator.AddValidation("#cnpjId", validator.ValidateCNPJ, "CNPJ invalido!");
+
+
+/Após adicionar as validações, você apenas precisa chamar o método ValidateAll, e o validador irá validar todo o conjunto retornando se todos os dados estão validos e quais não estão:/
+
+#+BEGIN_QUOTE
+
+    var result = validator.ValidateAll();
+
+#+END_QUOTE
