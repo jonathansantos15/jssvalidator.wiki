@@ -34,7 +34,7 @@ var  validator = new JssValidator();
 /O primeiro parâmetro da função é o identificador/classe do elemento a ser verificado.
 O segundo parâmetro da função é a mensagem de erro a ser retornada no JSON. /
 
-Código de exemplo: https://imgur.com/olQ2ks3
+Código de exemplo: [[https://imgur.com/olQ2ks3]]
 
 #+BEGIN_QUOTE
 
@@ -48,7 +48,7 @@ validator.ValidateMail('#cnpjId', 'CNPJ inválido, insira um CNPJ correto!');
 
 Você pode utilizá-lo par validar um conjunto de elementos:
 
-Código de exemplo: https://imgur.com/jfCPFCC
+Código de exemplo: [[https://imgur.com/jfCPFCC]]
 
 /Instância do validador:/
 
